@@ -36,7 +36,7 @@ export default function Press({
 					>
 						<Card
 							image={item?.image}
-							title={`"${item?.title}"`}
+							title={<q>{item?.title}</q>}
 							overline={item.source}
 							footer={formatDate(locale, item.date)}
 							href={item.url}

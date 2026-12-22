@@ -3,8 +3,8 @@ import { Upload } from "@payload-types";
 import { cn } from "@/utils/helpers";
 import Figure from "../Figure";
 
-export interface CardProps extends Omit<AllHTMLAttributes<HTMLElement>, "size"> {
-	title?: string;
+export interface CardProps extends Omit<AllHTMLAttributes<HTMLElement>, "size" | "title"> {
+	title?: string | ReactNode;
 	image?: Upload;
 	overline?: string | ReactNode;
 	footer?: string | ReactNode;
